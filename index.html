@@ -12,20 +12,122 @@
     :root {
       --page-bg: #f1f5f9;
       --card: #ffffff;
+      --card-alt: #f8fafc;
       --text: #0f172a;
       --muted: #475569;
       --border: #e2e8f0;
       --primary: #1d4ed8;
       --primary-soft: #eff6ff;
+      --primary-border: #bfdbfe;
       --accent: #dc2626;
       --accent-soft: #fef2f2;
       --gold: #d97706;
       --gold-soft: #fffbeb;
       --green: #059669;
       --green-soft: #ecfdf5;
+      --nav-bg: rgba(255, 255, 255, 0.96);
+      --filter-bg: rgba(241, 245, 249, 0.94);
       --radius: 16px;
       --shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
     }
+
+    /* Dark Mode Palette (auto OS + manual override) */
+    [data-theme="dark"] {
+      --page-bg: #0b1120;
+      --card: #1e293b;
+      --card-alt: #162032;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #334155;
+      --primary: #60a5fa;
+      --primary-soft: #172554;
+      --primary-border: #1e40af;
+      --accent: #f87171;
+      --accent-soft: #3b1219;
+      --gold: #fbbf24;
+      --gold-soft: #38280b;
+      --green: #34d399;
+      --green-soft: #0c2e24;
+      --nav-bg: rgba(15, 23, 42, 0.95);
+      --filter-bg: rgba(11, 17, 32, 0.94);
+      --shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .theme-toggle {
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      backdrop-filter: blur(6px);
+      white-space: nowrap;
+    }
+    .theme-toggle:hover { background: rgba(255, 255, 255, 0.24); }
+
+    [data-theme="dark"] .item-card.highlight-hot {
+      background: linear-gradient(to right, #3b1219, #1e293b 38%);
+    }
+    [data-theme="dark"] .item-card.highlight-shop {
+      background: linear-gradient(to right, #38280b, #1e293b 38%);
+    }
+    [data-theme="dark"] .item-card.highlight-xmas {
+      background: linear-gradient(to right, #0c2e24, #1e293b 38%);
+    }
+    [data-theme="dark"] .item-card.transit,
+    [data-theme="dark"] details.more-box,
+    [data-theme="dark"] .rate-bar,
+    [data-theme="dark"] .check-item.done {
+      background: var(--card-alt);
+    }
+    [data-theme="dark"] .backup-item,
+    [data-theme="dark"] .check-item,
+    [data-theme="dark"] .tab-btn,
+    [data-theme="dark"] .day-pill,
+    [data-theme="dark"] .card,
+    [data-theme="dark"] table.r-table tr {
+      background: var(--card);
+    }
+    [data-theme="dark"] .day-pill.active {
+      background: #3b82f6;
+      border-color: #3b82f6;
+      color: #fff;
+    }
+    [data-theme="dark"] .tab-btn.active {
+      background: #2563eb;
+      border-color: #2563eb;
+      color: #fff;
+    }
+    [data-theme="dark"] .item-key,
+    [data-theme="dark"] .tap-btn span,
+    [data-theme="dark"] table.r-table td::before { color: #cbd5e1; }
+    [data-theme="dark"] .item-key strong,
+    [data-theme="dark"] th { color: #f8fafc; }
+    [data-theme="dark"] th { background: #162032; }
+    [data-theme="dark"] .tap-btn { color: #dbeafe; border-color: var(--primary-border); }
+    [data-theme="dark"] .chip-link { border-color: var(--primary-border); }
+    [data-theme="dark"] .chip-link.tabelog { background: #431407; color: #fdba74; border-color: #9a3412; }
+    [data-theme="dark"] tr.row-good,
+    [data-theme="dark"] table.r-table tr.row-good { background: #0c2e24; border-color: #065f46; }
+    [data-theme="dark"] tr.row-bad,
+    [data-theme="dark"] table.r-table tr.row-bad { background: #3b1219; border-color: #991b1b; }
+    [data-theme="dark"] tr.row-total,
+    [data-theme="dark"] table.r-table tr.row-total { background: #38280b; border-color: #92400e; }
+    [data-theme="dark"] .alert.info { background: #172554; border-color: #1e40af; color: #bfdbfe; }
+    [data-theme="dark"] .alert.warn { background: #38280b; border-color: #92400e; color: #fde68a; }
+    [data-theme="dark"] .alert.danger { background: #3b1219; border-color: #991b1b; color: #fecaca; }
+    [data-theme="dark"] .sausage-highlight { background: #7f1d1d; color: #fef08a; border-color: #f87171; }
+    [data-theme="dark"] .rate-bar input { background: #0f172a; color: #f8fafc; border-color: #475569; }
+    [data-theme="dark"] .time-col { background: #334155 !important; }
+    [data-theme="dark"] .item-card.highlight-hot .time-col { background: #7f1d1d !important; color: #fecaca; }
+    [data-theme="dark"] .item-card.highlight-shop .time-col { background: #78350f !important; color: #fde68a; }
+    [data-theme="dark"] .item-card.highlight-xmas .time-col { background: #064e3b !important; color: #a7f3d0; }
+    [data-theme="dark"] .mobile-bottom-nav { border-top-color: #334155; }
+    [data-theme="dark"] .m-tab-btn { color: #94a3b8; }
+    [data-theme="dark"] .m-tab-btn.active { color: #60a5fa; }
 
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     html { scroll-behavior: smooth; }
@@ -119,7 +221,7 @@
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(255, 255, 255, 0.96);
+      background: var(--nav-bg);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
@@ -162,7 +264,7 @@
       position: sticky;
       top: 56px;
       z-index: 30;
-      background: rgba(241, 245, 249, 0.94);
+      background: var(--filter-bg);
       backdrop-filter: blur(8px);
       padding: 8px 0 10px;
       margin: -4px 0 10px;
@@ -618,7 +720,7 @@
         left: 0;
         right: 0;
         z-index: 50;
-        background: rgba(255, 255, 255, 0.97);
+        background: var(--nav-bg);
         backdrop-filter: blur(12px);
         border-top: 1px solid #cbd5e1;
         padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
@@ -722,6 +824,7 @@
     <div class="container">
       <div class="hero-top">
         <h1>大阪 4 天 3 夜 荒野大鏢客 & 代購之旅</h1>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切換深淺色模式">🌙 深色</button>
       </div>
       <div class="hero-badges">
         <span class="badge">📅 12/15 (二) – 12/18 (五)</span>
@@ -1546,6 +1649,31 @@
         }, 2050);
       });
     });
+    // Auto OS Dark Mode + Manual Toggle
+    const THEME_KEY = "osaka_2026_theme";
+    const themeBtn = document.getElementById("theme-toggle");
+    const mediaDark = window.matchMedia("(prefers-color-scheme: dark)");
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      themeBtn.textContent = theme === "dark" ? "☀️ 淺色" : "🌙 深色";
+    }
+
+    const savedTheme = localStorage.getItem(THEME_KEY);
+    applyTheme(savedTheme || (mediaDark.matches ? "dark" : "light"));
+
+    mediaDark.addEventListener("change", e => {
+      if (!localStorage.getItem(THEME_KEY)) {
+        applyTheme(e.matches ? "dark" : "light");
+      }
+    });
+
+    themeBtn.addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      localStorage.setItem(THEME_KEY, next);
+      applyTheme(next);
+    });
+
     // Fullscreen Landscape Staff Card
     const staffTrigger = document.getElementById("open-staff-card");
     const staffModal = document.getElementById("staff-fullscreen");
