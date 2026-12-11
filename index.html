@@ -356,6 +356,64 @@
       padding: 1px 8px;
       border-radius: 8px;
       border: 1px solid #fca5a5;
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.12s ease;
+    }
+    .sausage-highlight:active { transform: scale(0.94); }
+
+    /* German Sausage Easter Egg Overlay */
+    #sausage-egg {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      opacity: 0;
+      visibility: hidden;
+    }
+    #sausage-egg.show {
+      visibility: visible;
+      animation: sausageShow 2s ease-in-out forwards;
+    }
+    #sausage-egg .sausage-wrap {
+      filter: drop-shadow(0 16px 28px rgba(0, 0, 0, 0.35));
+      transform-origin: center bottom;
+    }
+    #sausage-egg.show .sausage-wrap {
+      animation: duaiDuai 2s cubic-bezier(0.28, 0.84, 0.42, 1) forwards;
+    }
+    #sausage-egg .sausage-label {
+      margin-top: 10px;
+      background: #b91c1c;
+      color: #fef08a;
+      font-weight: 900;
+      font-size: 18px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      box-shadow: 0 6px 18px rgba(185, 28, 28, 0.45);
+      border: 2px solid #fef08a;
+    }
+
+    @keyframes sausageShow {
+      0% { opacity: 0; }
+      8% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    @keyframes duaiDuai {
+      0%   { transform: scale(0.2) translateY(60px) rotate(-12deg); }
+      15%  { transform: scale(1.18, 0.84) translateY(-14px) rotate(6deg); }
+      26%  { transform: scale(0.88, 1.15) translateY(8px) rotate(-4deg); }
+      38%  { transform: scale(1.12, 0.90) translateY(-10px) rotate(4deg); }
+      50%  { transform: scale(0.94, 1.07) translateY(4px) rotate(-2deg); }
+      62%  { transform: scale(1.04, 0.97) translateY(-2px) rotate(1deg); }
+      75%  { transform: scale(1, 1) translateY(0) rotate(0deg); }
+      90%  { transform: scale(1.05, 0.95) translateY(-6px) rotate(3deg); }
+      100% { transform: scale(0.4) translateY(-40px) rotate(-8deg); }
     }
 
     /* Section Cards */
@@ -1083,7 +1141,7 @@
               <td>天王寺（必逛）</td>
               <td data-label="活動：">てんしば 2026（天王寺公園）</td>
               <td data-label="時間：">11/20–12/25｜平日 11:00–21:00（L.O. 20:30）｜免費</td>
-              <td data-label="安排：">3 棵巨樹、熱紅酒、<strong>吃德國香腸</strong>。👉 <strong>Day 3 17:35–19:15</strong>（點燈就拍、閃人避擠）</td>
+              <td data-label="安排：">3 棵巨樹、熱紅酒、<span class="sausage-highlight">吃德國香腸</span>。👉 <strong>Day 3 17:35–19:15</strong>（點燈就拍、閃人避擠）</td>
             </tr>
             <tr>
               <td>梅田（戶外）</td>
@@ -1275,6 +1333,42 @@
 
   </main>
 
+  <!-- GERMAN SAUSAGE EASTER EGG -->
+  <div id="sausage-egg" aria-hidden="true">
+    <div class="sausage-wrap">
+      <svg width="240" height="145" viewBox="0 0 260 155" xmlns="http://www.w3.org/2000/svg">
+        <!-- Steam puffs -->
+        <path d="M95 28 Q90 16 98 8" stroke="#fff7ed" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.9"/>
+        <path d="M130 22 Q125 10 133 2" stroke="#fff7ed" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.9"/>
+        <path d="M165 28 Q160 16 168 8" stroke="#fff7ed" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.9"/>
+        <!-- Curved German Sausage Body -->
+        <defs>
+          <linearGradient id="sausageGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#e05a2b"/>
+            <stop offset="45%" stop-color="#b83b14"/>
+            <stop offset="100%" stop-color="#7c1f08"/>
+          </linearGradient>
+        </defs>
+        <!-- End knots -->
+        <ellipse cx="30" cy="82" rx="10" ry="7" fill="#7c1f08" transform="rotate(-25 30 82)"/>
+        <ellipse cx="230" cy="82" rx="10" ry="7" fill="#7c1f08" transform="rotate(25 230 82)"/>
+        <!-- Main juicy sausage curve -->
+        <path d="M35 76 C70 128, 190 128, 225 76 C238 58, 218 36, 198 54 C172 82, 88 82, 62 54 C42 36, 22 58, 35 76 Z"
+              fill="url(#sausageGrad)" stroke="#5c1505" stroke-width="4"/>
+        <!-- Glossy highlight -->
+        <path d="M62 66 C92 92, 168 92, 198 66" stroke="#ff9f6e" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.55"/>
+        <!-- Grill marks -->
+        <path d="M78 74 L86 98" stroke="#450a0a" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+        <path d="M108 82 L114 106" stroke="#450a0a" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+        <path d="M142 82 L138 106" stroke="#450a0a" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+        <path d="M174 74 L168 98" stroke="#450a0a" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+        <!-- Yellow mustard squiggle -->
+        <path d="M68 78 Q82 65 96 82 T126 86 T158 84 T188 76" stroke="#facc15" stroke-width="6" stroke-linecap="round" fill="none"/>
+      </svg>
+    </div>
+    <div class="sausage-label">🌭 ㄉㄨㄞ ㄉㄨㄞ 德國香腸！！</div>
+  </div>
+
   <!-- MOBILE BOTTOM THUMB NAV -->
   <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
     <button class="m-tab-btn active" data-tab="itinerary"><span class="ico">📅</span><span>行程</span></button>
@@ -1345,6 +1439,21 @@
         saved[id] = cb.checked;
         localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
         cb.closest(".check-item").classList.toggle("done", cb.checked);
+      });
+    });
+
+    // German Sausage Easter Egg (2s bouncy animation)
+    const sausageEgg = document.getElementById("sausage-egg");
+    let sausageTimer = null;
+    document.querySelectorAll(".sausage-highlight").forEach(el => {
+      el.addEventListener("click", () => {
+        clearTimeout(sausageTimer);
+        sausageEgg.classList.remove("show");
+        void sausageEgg.offsetWidth; // trigger reflow to replay animation
+        sausageEgg.classList.add("show");
+        sausageTimer = setTimeout(() => {
+          sausageEgg.classList.remove("show");
+        }, 2050);
       });
     });
   </script>
