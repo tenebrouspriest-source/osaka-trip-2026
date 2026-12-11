@@ -416,6 +416,84 @@
       100% { transform: scale(0.4) translateY(-40px) rotate(-8deg); }
     }
 
+    /* Fullscreen Landscape Staff Card */
+    .staff-card-trigger {
+      margin-top: 12px;
+      padding: 14px;
+      border-radius: 14px;
+      background: #0f172a;
+      color: #fff;
+      cursor: pointer;
+      border: 2px solid #334155;
+      transition: transform 0.12s ease, border-color 0.15s ease;
+    }
+    .staff-card-trigger:hover { border-color: #60a5fa; }
+    .staff-card-trigger:active { transform: scale(0.98); }
+
+    #staff-fullscreen {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      background: #020617;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    #staff-fullscreen.open { display: flex; }
+    #staff-fullscreen .fs-inner {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 48px;
+      text-align: center;
+      position: relative;
+    }
+    #staff-fullscreen .fs-jp {
+      font-size: clamp(34px, 7vw, 72px);
+      font-weight: 900;
+      line-height: 1.35;
+      color: #fef08a;
+      letter-spacing: 0.03em;
+      word-break: keep-all;
+    }
+    #staff-fullscreen .fs-zh {
+      margin-top: 18px;
+      font-size: clamp(16px, 2.5vw, 24px);
+      color: #94a3b8;
+      font-weight: 700;
+    }
+    #staff-fullscreen .fs-close {
+      position: absolute;
+      top: 18px;
+      right: 22px;
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    @media (orientation: portrait) {
+      #staff-fullscreen .fs-inner {
+        width: 100vh;
+        height: 100vw;
+        transform: rotate(90deg);
+        transform-origin: center center;
+        flex-shrink: 0;
+        padding: 24px 40px;
+      }
+      #staff-fullscreen .fs-jp {
+        font-size: clamp(32px, 8vh, 58px);
+      }
+    }
+
     /* Section Cards */
     .card {
       background: #fff;
@@ -1103,8 +1181,11 @@
 若現場公告臨時改為需樓層整理券：12/16 日本時間 08:00 點上方「LUCUA SOUTH 整理券行事曆」內的 AirWait 連結（免費、無紙本券）➔ 選 1 人 ➔ 填 Email 領電子號碼牌並截圖 ➔ 依時間至 1F 指定點報到（不可再入場）。</div>
         </details>
 
-        <div style="margin-top:12px; padding:14px; border-radius:14px; background:#0f172a; color:#fff;">
-          <div style="font-size:12px; color:#93c5fd; font-weight:700; margin-bottom:4px;">🇯🇵 店員出示卡（找不到時直接拿手機給店員看）</div>
+        <div class="staff-card-trigger" id="open-staff-card" role="button" tabindex="0">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:4px;">
+            <span style="font-size:12px; color:#93c5fd; font-weight:700;">🇯🇵 店員出示卡（直接拿手機給店員看）</span>
+            <span style="font-size:11px; background:#1e40af; color:#dbeafe; padding:2px 8px; border-radius:999px; font-weight:700;">👆 點擊橫向全螢幕放大</span>
+          </div>
           <div style="font-size:12.5px; color:#cbd5e1; margin-bottom:6px;">中文：不好意思，請問目前徽章還有貨嗎？</div>
           <div style="font-size:18px; font-weight:900; line-height:1.45; color:#fef08a; letter-spacing:0.02em;">すみません、現在ピンバッジの在庫はありますか？</div>
         </div>
@@ -1369,6 +1450,15 @@
     <div class="sausage-label">🌭 ㄉㄨㄞ ㄉㄨㄞ 德國香腸！！</div>
   </div>
 
+  <!-- FULLSCREEN LANDSCAPE STAFF CARD -->
+  <div id="staff-fullscreen" role="dialog" aria-modal="true" aria-label="店員出示卡全螢幕">
+    <div class="fs-inner">
+      <button class="fs-close" id="close-staff-card" type="button">✕ 點擊關閉</button>
+      <div class="fs-jp">すみません、<br>現在ピンバッジの<br>在庫はありますか？</div>
+      <div class="fs-zh">（中文：不好意思，請問目前徽章還有貨嗎？）</div>
+    </div>
+  </div>
+
   <!-- MOBILE BOTTOM THUMB NAV -->
   <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
     <button class="m-tab-btn active" data-tab="itinerary"><span class="ico">📅</span><span>行程</span></button>
@@ -1456,6 +1546,19 @@
         }, 2050);
       });
     });
+    // Fullscreen Landscape Staff Card
+    const staffTrigger = document.getElementById("open-staff-card");
+    const staffModal = document.getElementById("staff-fullscreen");
+    function openStaffModal() {
+      staffModal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+    function closeStaffModal() {
+      staffModal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+    staffTrigger.addEventListener("click", openStaffModal);
+    staffModal.addEventListener("click", closeStaffModal);
   </script>
 </body>
 </html>
