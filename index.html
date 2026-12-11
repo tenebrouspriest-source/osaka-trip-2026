@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>大阪 4 天 3 夜荒野大嫖客＆代購之旅 (2026/12/15–12/18)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #26354d;
+      --card: #ffffff;
+      --page-bg: #f1f5f9;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --accent: #dc2626;
+      --accent-soft: #fef2f2;
+      --gold: #d97706;
+      --gold-soft: #fffbeb;
+      --green: #059669;
+      --green-soft: #ecfdf5;
+      --purple: #7c3aed;
+      --purple-soft: #f5f3ff;
+      --radius: 16px;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--page-bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #312e81 100%);
+      color: #fff;
+      padding: 28px 16px 24px;
+    }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.14);
+      color: #e2e8f0;
+      backdrop-filter: blur(6px);
+    }
+    .badge.hot { background: rgba(239, 68, 68, 0.28); color: #fecaca; }
+    .badge.ok { background: rgba(16, 185, 129, 0.26); color: #a7f3d0; }
+
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: clamp(22px, 4vw, 32px);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+    .hero-sub {
+      margin: 0 0 18px;
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+    }
+    .summary-card {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 14px;
+      padding: 14px;
+      backdrop-filter: blur(8px);
+    }
+    .summary-card .label {
+      font-size: 12px;
+      color: #93c5fd;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .summary-card .val {
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .summary-card .meta {
+      font-size: 12px;
+      color: #cbd5e1;
+      margin-top: 4px;
+    }
+    .hero-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 8px;
+      padding: 6px 12px;
+      border-radius: 10px;
+      background: #fff;
+      color: #1e3a8a;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .hero-btn:hover { background: #eff6ff; text-decoration: none; }
+
+    /* Sticky Tabs */
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-tabs {
+      display: flex;
+      gap: 6px;
+      padding: 10px 16px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .nav-tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      padding: 9px 15px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+      font-family: inherit;
+    }
+    .tab-btn:hover { background: #f8fafc; color: var(--text); }
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 4px 12px rgba(29, 78, 216, 0.25);
+    }
+
+    /* Main */
+    main { padding: 20px 16px 60px; }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* Day Filter */
+    .day-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .day-pill {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .day-pill.active {
+      background: #0f172a;
+      color: #fff;
+      border-color: #0f172a;
+    }
+
+    /* Day Block */
+    .day-section { margin-bottom: 28px; }
+    .day-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: linear-gradient(90deg, #1e3a8a, #2563eb);
+      color: #fff;
+      padding: 14px 18px;
+      border-radius: 14px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+    }
+    .day-header h2 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 900;
+    }
+    .day-tag {
+      font-size: 12px;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Timeline Items */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .item-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      display: grid;
+      grid-template-columns: 78px 1fr;
+      gap: 12px;
+      align-items: start;
+    }
+    .item-card.highlight-hot {
+      border-left: 5px solid var(--accent);
+      background: linear-gradient(to right, #fff5f5, #ffffff 35%);
+    }
+    .item-card.highlight-shop {
+      border-left: 5px solid var(--gold);
+      background: linear-gradient(to right, #fffbeb, #ffffff 35%);
+    }
+    .item-card.highlight-xmas {
+      border-left: 5px solid var(--green);
+      background: linear-gradient(to right, #ecfdf5, #ffffff 35%);
+    }
+    .item-card.transit {
+      background: #f8fafc;
+      border-style: dashed;
+    }
+    .item-card.backup {
+      background: #fafafa;
+      margin-left: 18px;
+      border-left: 4px solid #94a3b8;
+    }
+
+    .time-col {
+      font-weight: 900;
+      font-size: 15px;
+      color: var(--primary);
+      padding-top: 2px;
+    }
+    .item-card.backup .time-col {
+      font-size: 12px;
+      color: #64748b;
+      background: #e2e8f0;
+      text-align: center;
+      border-radius: 8px;
+      padding: 3px 6px;
+    }
+    .item-card.highlight-hot .time-col { color: var(--accent); }
+
+    .item-title {
+      font-weight: 800;
+      font-size: 16px;
+      margin: 0 0 6px;
+      color: var(--text);
+    }
+    .item-notes {
+      font-size: 14px;
+      color: var(--muted);
+      white-space: pre-line;
+      margin: 0;
+    }
+    .item-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .chip-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+    }
+    .chip-link.tabelog {
+      background: #fff7ed;
+      color: #c2410c;
+      border-color: #fed7aa;
+    }
+
+    .sausage-highlight {
+      display: inline-block;
+      font-weight: 900;
+      font-size: 18px;
+      color: #b91c1c;
+      background: #fee2e2;
+      padding: 1px 8px;
+      border-radius: 8px;
+      border: 1px solid #fca5a5;
+    }
+
+    /* Section Cards */
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+    .card h3 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Quick Mobile Buttons */
+    .link-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 10px;
+    }
+    .tap-btn {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--primary-soft);
+      border: 1px solid #bfdbfe;
+      color: #1e3a8a;
+      transition: transform 0.1s ease;
+    }
+    .tap-btn:hover { transform: translateY(-1px); text-decoration: none; background: #dbeafe; }
+    .tap-btn strong { font-size: 14px; }
+    .tap-btn span { font-size: 12px; color: #475569; }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f1f5f9;
+      font-weight: 800;
+      color: #1e293b;
+      white-space: nowrap;
+    }
+    tr.row-good { background: #ecfdf5; }
+    tr.row-bad { background: #fef2f2; }
+    tr.row-total { background: #fffbeb; font-weight: 900; }
+
+    /* Alerts */
+    .alert {
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      margin: 10px 0;
+    }
+    .alert.warn { background: var(--gold-soft); border: 1px solid #fde68a; color: #92400e; }
+    .alert.danger { background: var(--accent-soft); border: 1px solid #fecaca; color: #991b1b; }
+    .alert.info { background: var(--primary-soft); border: 1px solid #bfdbfe; color: #1e40af; }
+
+    /* Checklist */
+    .checklist { display: flex; flex-direction: column; gap: 8px; }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+      background: #fff;
+    }
+    .check-item input { margin-top: 4px; width: 17px; height: 17px; accent-color: var(--primary); }
+    .check-item.done { background: #f8fafc; color: #94a3b8; text-decoration: line-through; }
+
+    /* Rate Input */
+    .rate-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      padding: 10px 14px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .rate-bar input {
+      width: 90px;
+      padding: 5px 8px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .item-card {
+        grid-template-columns: 1fr;
+        gap: 6px;
+      }
+      .item-card.backup { margin-left: 8px; }
+      .time-col { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-badges">
+        <span class="badge">📅 2026/12/15 (二) – 12/18 (五)</span>
+        <span class="badge ok">✅ 全程 4 天皆為平日</span>
+        <span class="badge hot">🔥 極限 4 炮（1 探店＋2 舊愛＋雙炮）</span>
+        <span class="badge">🎒 無托運僅手提 7kg</span>
+      </div>
+      <h1>大阪 4 天 3 夜荒野大嫖客＆代購之旅</h1>
+      <p class="hero-sub">專為兄弟打造：松島新地班表鎖定作戰 × 寶可夢雙店一日完封 × 關西機場 Chiikawa × 天王寺＆梅田聖誕市集</p>
+
+      <div class="summary-grid">
+        <div class="summary-card">
+          <div class="label">✈️ 去程／回程航班（皆 KIX T1）</div>
+          <div class="val">12/15 AK176 (15:40 → 19:30)</div>
+          <div class="val">12/18 VZ567 (12:00 → 14:20)</div>
+          <div class="meta">無托運免等轉盤，但 VZ 回程嚴格限重手提 7kg</div>
+        </div>
+        <div class="summary-card">
+          <div class="label">🏨 住宿飯店（九條神級地利）</div>
+          <div class="val">REST COLLECTION Kujo Osaka</div>
+          <div class="meta">大阪市西区九条1-13-22｜距松島新地步行 3–5 分</div>
+          <a class="hero-btn" href="https://maps.app.goo.gl/7uCUeezW7ZM7Ed3W9?g_st=il" target="_blank" rel="noopener">📍 開啟飯店 Google Maps</a>
+        </div>
+        <div class="summary-card">
+          <div class="label">💃 目標舊愛班表鎖定</div>
+          <div class="val">週三～週六 16:00 – 00:00</div>
+          <div class="meta">週二公休 ➔ Day 1 探新店｜Day 2–3 鎖定舊愛</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- STICKY NAV -->
+  <nav class="nav-wrap">
+    <div class="container nav-tabs">
+      <button class="tab-btn active" data-tab="itinerary">📅 每日行程</button>
+      <button class="tab-btn" data-tab="shopping">🛍️ 代購＆市集攻略</button>
+      <button class="tab-btn" data-tab="ladybug">🐞 瓢蟲實戰筆記</button>
+      <button class="tab-btn" data-tab="transit">🚇 交通與預算</button>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- TAB 1: ITINERARY -->
+    <section id="tab-itinerary" class="tab-panel active">
+      <div class="day-filters">
+        <button class="day-pill active" data-day="all">全部 4 天</button>
+        <button class="day-pill" data-day="day1">Day 1 (12/15 二)</button>
+        <button class="day-pill" data-day="day2">Day 2 (12/16 三)</button>
+        <button class="day-pill" data-day="day3">Day 3 (12/17 四)</button>
+        <button class="day-pill" data-day="day4">Day 4 (12/18 五)</button>
+      </div>
+
+      <!-- DAY 1 -->
+      <div class="day-section" data-day="day1">
+        <div class="day-header">
+          <h2>Day 1｜12/15 [星期二] 抵達大阪・九條入住・探新店首戰</h2>
+          <span class="day-tag">舊愛週二公休 ➔ 探新店</span>
+        </div>
+        <div class="timeline">
+          <div class="item-card">
+            <div class="time-col">15:40</div>
+            <div>
+              <div class="item-title">✈️ TPE &gt; KIX（AirAsia AK176）</div>
+              <p class="item-notes">桃園第 1 航廈飛關西第 1 航廈（無托運行李僅手提，登機＆下機最輕便）。</p>
+            </div>
+          </div>
+          <div class="item-card">
+            <div class="time-col">19:30</div>
+            <div>
+              <div class="item-title">著陸（關西機場第 1 航廈）</div>
+              <p class="item-notes">無托運行李免等轉盤！預計 20:05–20:15 即可快速出關。</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1" target="_blank" rel="noopener">📍 Kansai Airport Terminal 1</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card transit">
+            <div class="time-col">20:15</div>
+            <div>
+              <div class="item-title">🚆 交通：關西機場 T1 → 九條站（約 55–60 分，¥1,180–¥1,700）</div>
+              <p class="item-notes">【方案 1 推薦省力】南海電鐵 Rapi:t 特急（約 38 分，¥1,490）或空港急行（約 44 分，¥970）至「難波站」➔ 站內轉乘阪神難波線至「九条站」（2 站約 4 分，¥210），走「1 號出口（有電梯）」步行約 3–4 分抵飯店。
+【方案 2 JR】JR 關空快速至「弁天町站」轉地鐵中央線 1 站至「九条站」（2 號出口有電梯）。</p>
+            </div>
+          </div>
+          <div class="item-card">
+            <div class="time-col">21:15</div>
+            <div>
+              <div class="item-title">飯店 Check-in ＆ 放行李（REST COLLECTION Kujo Osaka）</div>
+              <p class="item-notes">地址：大阪市西区九条1-13-22。距松島新地僅步行 3–5 分！
+💊【戰前準備】若打算今晚吃 Kamagra 果凍威而鋼，機上／晚餐請勿吃太油膩，回飯店放行李時即可先吃 1 包（20–30 分後起效）。</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://maps.app.goo.gl/7uCUeezW7ZM7Ed3W9?g_st=il" target="_blank" rel="noopener">📍 REST COLLECTION Kujo Osaka</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card highlight-hot">
+            <div class="time-col">21:40</div>
+            <div>
+              <div class="item-title">🔥 主軸第 1 炮（夜場）：松島新地 — 【探新店找新妹子！】</div>
+              <p class="item-notes">飯店步行 3–5 分即達（24:00 準時關門，最晚 23:15–23:30 進場）。
+💡【班表情報配合】目標舊愛上班時間為「週三～週六 16:00–00:00」，故週二晚上她公休！今晚剛好把「探新店找新妹子」安排在第一晚，完全不浪費明後天舊愛的上班時段！</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Matsushima+Shinchi+Osaka" target="_blank" rel="noopener">📍 松島新地 (Google Maps)</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 2 -->
+      <div class="day-section" data-day="day2">
+        <div class="day-header">
+          <h2>Day 2｜12/16 [星期三] 雙寶可夢一日完封・舊愛首戰・天王寺聖誕市集</h2>
+          <span class="day-tag">舊愛 16:00 開班首戰</span>
+        </div>
+        <div class="timeline">
+          <div class="item-card transit">
+            <div class="time-col">10:00</div>
+            <div>
+              <div class="item-title">🚇 交通：九條站 → 梅田站 / 大阪站（約 18 分，¥240）</div>
+              <p class="item-notes">地鐵中央線「九条站」➔「本町站」轉御堂筋線至「梅田站」，步行至 JR 大阪站南側「LUCUA SOUTH」。</p>
+            </div>
+          </div>
+          <div class="item-card highlight-shop">
+            <div class="time-col">10:25</div>
+            <div>
+              <div class="item-title">🛍️ 代購任務 ①：Pokémon Center Osaka（梅田 LUCUA SOUTH 13F）</div>
+              <p class="item-notes">⚠️【2026 最新地點＆整理券攻略】原大丸梅田 13F 已更名為「LUCUA SOUTH 13F」（10:00–20:00）。
+1. 若當日 10F–13F 尚未開放自由入場，須於當日 08:00 上網透過 LUCUA SOUTH 特設網的「Airウェイト (AirWait)」系統領取整理券（連結見「代購＆市集攻略」頁）。
+2. 目標：梅田限定徽章（Logo Pin）＆ 季節限定娃娃。</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Pokemon+Center+Osaka+Daimaru+Umeda" target="_blank" rel="noopener">📍 Pokémon Center Osaka</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card highlight-xmas">
+            <div class="time-col">11:45</div>
+            <div>
+              <div class="item-title">🎄 梅田室內聖誕市集（順遊）：阪急うめだ本店 9F 聖誕市集 ＆ 午餐</div>
+              <p class="item-notes">就在梅田對面！阪急百貨 9F 祝祭廣場室內聖誕市集（至 12/25），逛完順便吃午餐（下午 16:00 要開戰建議吃清爽一點，避免過油影響果凍吸收）。</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Hankyu+Umeda+Main+Store" target="_blank" rel="noopener">📍 阪急うめだ本店</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card backup">
+            <div class="time-col">備選</div>
+            <div>
+              <div class="item-title">午餐（烏龍麵，★推薦清爽）：阪急三番街 / 梅田周邊烏龍麵</div>
+              <p class="item-notes">清淡湯麵不油膩，對下午 16:00 戰力最友善。</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Hankyu+Sanbangai+Osaka" target="_blank" rel="noopener">📍 阪急三番街</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card backup">
+            <div class="time-col">備選</div>
+            <div>
+              <div class="item-title">午餐（牛舌定食）：利久牛舌 大阪站店</div>
+              <p class="item-notes">位於大阪站エキマルシェ內，補充蛋白質首選（Tabelog 3.48）。</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Rikyu+Osaka+Station" target="_blank" rel="noopener">📍 利久牛舌 大阪站店</a>
+                <a class="chip-link tabelog" href="https://tabelog.com/osaka/A2701/A270101/27057042/" target="_blank" rel="noopener">🍽️ Tabelog 3.48</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card transit">
+            <div class="time-col">13:15</div>
+            <div>
+              <div class="item-title">🚇 交通：梅田站 → 心齋橋站（御堂筋線直達 7 分，¥240）</div>
+              <p class="item-notes">兩間寶可夢中心在同一條「御堂筋線」上，直達只要 7 分鐘！一次掃完最順路。</p>
+            </div>
+          </div>
+          <div class="item-card highlight-shop">
+            <div class="time-col">13:25</div>
+            <div>
+              <div class="item-title">🛍️ 代購任務 ②：Pokémon Center Osaka DX（大丸心齋橋店 本館 9F）</div>
+              <p class="item-notes">營業時間 10:00–20:00，週三平日通常「免整理券自由入場」。補齊心齋橋 DX 限定徽章（Logo Pin）與梅田店缺貨的季節娃娃！一日完封大阪兩間寶可夢，明天整天解放！</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Pokemon+Center+Osaka+DX+Daimaru+Shinsaibashi" target="_blank" rel="noopener">📍 Pokémon Center Osaka DX</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card transit">
+            <div class="time-col">14:40</div>
+            <div>
+              <div class="item-title">🚇 交通：大阪難波/心齋橋 → 九條站（回飯店卸貨，約 4–15 分，¥210–¥240）</div>
+              <p class="item-notes">從大丸心齋橋散步經心齋橋筋至大阪難波搭阪神線（4 分，¥210）回九條，把兩袋寶可夢戰利品放回飯店＋小休（15:30 可服今日份 Kamagra）。</p>
+            </div>
+          </div>
+          <div class="item-card highlight-hot">
+            <div class="time-col">16:00</div>
+            <div>
+              <div class="item-title">🔥 主軸第 2 炮（開班首戰）：松島新地 — 【找舊愛（第 1 回）】</div>
+              <p class="item-notes">💡【搶頭香時段】目標舊愛「週三 16:00 準時上班」！剛開班人少免排隊、妹子精神與狀態最佳！</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Matsushima+Shinchi+Osaka" target="_blank" rel="noopener">📍 松島新地 (Google Maps)</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card transit">
+            <div class="time-col">18:00</div>
+            <div>
+              <div class="item-title">🚇 交通：九條站 → 天王寺站（約 20 分，¥290）</div>
+              <p class="item-notes">地鐵中央線「九条站」➔「本町站」轉御堂筋線直達「天王寺站」。</p>
+            </div>
+          </div>
+          <div class="item-card highlight-xmas">
+            <div class="time-col">18:30</div>
+            <div>
+              <div class="item-title">🎄 必逛目標：天王寺「クリスマスマーケット in 大阪 てんしば 2026」（待到 21:00 閉園！）</div>
+              <p class="item-notes">【專屬 2.5 小時慢慢逛】地點：天王寺公園「てんしば」（11/20–12/25，平日 11:00–21:00，L.O. 20:30，免費入場）。
+不用趕去難波！在這裡悠閒喝熱紅酒、<span class="sausage-highlight">吃德國香腸</span>、拍 3 棵巨型聖誕樹與 HARUKAS 夜景一直逛到 21:00 打烊！</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Tennoji+Park+Tenshiba+Osaka" target="_blank" rel="noopener">📍 天王寺公園 てんしば</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card transit">
+            <div class="time-col">21:00</div>
+            <div>
+              <div class="item-title">🚇 交通：天王寺站 → 九條站（或順路去難波看夜燈至 24:00，¥210–¥290）</div>
+              <p class="item-notes">方案 A：直接御堂筋線轉中央線回九條休息（約 20 分，¥290）。
+方案 B（體力夠）：搭御堂筋線至難波看「なんば光旅」燈飾（點燈至 24:00）＋吃宵夜再搭阪神回九條。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 3 -->
+      <div class="day-section" data-day="day3">
+        <div class="day-header">
+          <h2>Day 3｜12/17 [星期四] 睡飽逛難波・舊愛第 2 回・梅田聖誕市集・極限一日雙炮</h2>
+          <span class="day-tag">一日雙炮挑戰日</span>
+        </div>
+        <div class="timeline">
+          <div class="item-card">
+            <div class="time-col">10:30</div>
+            <div>
+              <div class="item-title">睡到自然醒 ＆ 輕鬆出門（寶可夢已於 Day 2 全部解決！）</div>
+              <p class="item-notes">今天早上不用趕開門搶店，可以好好補眠養精蓄銳！</p>
+            </div>
+          </div>
+          <div class="item-card transit">
+            <div class="time-col">11:15</div>
+            <div>
+              <div class="item-title">🚇 交通：九條站 → 大阪難波站（阪神難波線直達 4 分，¥210）</div>
+              <p class="item-notes">直達難波商圈。</p>
+            </div>
+          </div>
+          <div class="item-card">
+            <div class="time-col">11:30</div>
+            <div>
+              <div class="item-title">道頓堀 / 難波美食午餐 ＆ 逛街採買（藥妝/伴手禮/Namba Parks）</div>
+              <p class="item-notes">白天悠閒逛道頓堀、心齋橋或 Namba Parks，吃頓好的補體力（但下午 16:00 要開戰，14:00 後別吃太油）。</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Dotonbori+Osaka" target="_blank" rel="noopener">📍 道頓堀商圈 (Dotonbori)</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card backup">
+            <div class="time-col">備選</div>
+            <div>
+              <div class="item-title">午餐（烏龍麵，★推薦清爽）：道頓堀 今井 本店</div>
+              <p class="item-notes">創業 70 餘年的關西高湯烏龍麵名店（招牌豆皮烏龍麵），湯頭清甜不油膩（Tabelog 3.72）。</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Dotonbori+Imai+Honten" target="_blank" rel="noopener">📍 道頓堀 今井 本店</a>
+                <a class="chip-link tabelog" href="https://tabelog.com/osaka/A2701/A270202/27001279/" target="_blank" rel="noopener">🍽️ Tabelog 3.72</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card backup">
+            <div class="time-col">備選</div>
+            <div>
+              <div class="item-title">午餐（大阪燒）：美津の（Mizuno）</div>
+              <p class="item-notes">道頓堀超人氣老字號大阪燒（招牌山藥燒，Tabelog 3.74）。</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Mizuno+Okonomiyaki+Dotonbori" target="_blank" rel="noopener">📍 美津の (Mizuno)</a>
+                <a class="chip-link tabelog" href="https://tabelog.com/osaka/A2701/A270202/27001278/" target="_blank" rel="noopener">🍽️ Tabelog 3.74</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card backup">
+            <div class="time-col">備選</div>
+            <div>
+              <div class="item-title">午餐（拉麵）：神座拉麵 道頓堀店</div>
+              <p class="item-notes">關西經典白菜醬油湯頭拉麵，翻桌率極快（Tabelog 3.46）。</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Kamukura+Dotonbori" target="_blank" rel="noopener">📍 神座拉麵 道頓堀店</a>
+                <a class="chip-link tabelog" href="https://tabelog.com/osaka/A2701/A270202/27001432/" target="_blank" rel="noopener">🍽️ Tabelog 3.46</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card transit">
+            <div class="time-col">15:00</div>
+            <div>
+              <div class="item-title">🚇 交通：大阪難波站 → 九條站（回飯店卸貨，約 4 分，¥210）</div>
+              <p class="item-notes">回飯店放戰利品＆休息（15:30 可服今日份 Kamagra，切記 24 小時內上限 1 包）。</p>
+            </div>
+          </div>
+          <div class="item-card highlight-hot">
+            <div class="time-col">16:00</div>
+            <div>
+              <div class="item-title">🔥 主軸第 3 炮（下午場）：松島新地 — 【找舊愛（第 2 回）】</div>
+              <p class="item-notes">配合目標舊愛 16:00 上班！下午場拿下一城後，晚上再去梅田藍天大廈看聖誕市集！</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Matsushima+Shinchi+Osaka" target="_blank" rel="noopener">📍 松島新地 (Google Maps)</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card transit">
+            <div class="time-col">18:00</div>
+            <div>
+              <div class="item-title">🚇 交通：九條站 → 梅田站（約 18 分，¥240），步行至新梅田城</div>
+              <p class="item-notes">梅田站步行約 7–9 分鐘穿過地下道前往梅田藍天大廈。</p>
+            </div>
+          </div>
+          <div class="item-card highlight-xmas">
+            <div class="time-col">18:30</div>
+            <div>
+              <div class="item-title">🎄 梅田戶外聖誕市集：UMEDA SKY BUILDING Christmas 2026</div>
+              <p class="item-notes">地點：梅田藍天大廈 1F Wonder Square（平日 12:00–22:00，L.O. 21:30，巨型聖誕樹點燈至 23:00）。
+停留 2 小時＋充裕！⚠️【雙炮戰力提醒】若今晚打算挑戰「一日雙炮」，請勿喝過量熱紅酒，改喝熱巧克力或吃點熱食。</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Umeda+Sky+Building+Osaka" target="_blank" rel="noopener">📍 梅田藍天大廈 (Umeda Sky Building)</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card transit">
+            <div class="time-col">21:00</div>
+            <div>
+              <div class="item-title">🚇 交通：梅田站 → 九條站（約 18 分，¥240）</div>
+              <p class="item-notes">搭御堂筋線至本町轉中央線回九條（若還想看「なんば光旅」也可先去難波拍個照再回九條）。</p>
+            </div>
+          </div>
+          <div class="item-card highlight-hot">
+            <div class="time-col">21:30</div>
+            <div>
+              <div class="item-title">🔥 【極限第 4 炮・一日雙炮！】松島新地（夜場補槍：舊愛或新天菜）</div>
+              <p class="item-notes">💡【極限 4 炮唯一最佳解】目標舊愛週四上班至 00:00，晚上 21:30 回來還來得及再點她一次（或回訪 Day 1 探到的新店大菜）！
+⚠️ 注意：Kamagra 24h 內不可超過 1 包，晚場切勿補藥。結束後回飯店用「真空壓縮袋」打包娃娃進手提行李！</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Matsushima+Shinchi+Osaka" target="_blank" rel="noopener">📍 松島新地 (Google Maps)</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 4 -->
+      <div class="day-section" data-day="day4">
+        <div class="day-header">
+          <h2>Day 4｜12/18 [星期五] 關西機場 T1 出境・搶購 ANA × Chiikawa・返台</h2>
+          <span class="day-tag">嚴守 7kg 手提＋出境買娃</span>
+        </div>
+        <div class="timeline">
+          <div class="item-card">
+            <div class="time-col">08:40</div>
+            <div>
+              <div class="item-title">飯店退房（Check-out）＆ 確認手提行李重量</div>
+              <p class="item-notes">⚠️【無托運 7kg 限制】泰越捷航空 (VZ) 隨身主包＋小包合計限重「7 kg」且櫃檯/登機口嚴格秤重！務必預留空間與重量給等一下在機場管制區買的 Chiikawa 娃娃。</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://maps.app.goo.gl/7uCUeezW7ZM7Ed3W9?g_st=il" target="_blank" rel="noopener">📍 REST COLLECTION Kujo Osaka</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card transit">
+            <div class="time-col">08:50</div>
+            <div>
+              <div class="item-title">🚆 交通：九條站 → 關西機場第 1 航廈（約 55–60 分，¥1,180–¥1,700）</div>
+              <p class="item-notes">阪神難波線「九条站」（1號出口電梯）➔「大阪難波站」（4 分，¥210）➔ 轉乘南海電鐵 Rapi:t 特急（約 38 分，¥1,490）或空港急行（約 44 分，¥970）直達關西機場站，前往第 1 航廈（T1）國際線出發大廳。</p>
+            </div>
+          </div>
+          <div class="item-card">
+            <div class="time-col">09:50</div>
+            <div>
+              <div class="item-title">抵達關西機場 T1・櫃檯手提秤重貼標・過安檢與海關出境</div>
+              <p class="item-notes">雖無托運，但泰越捷常要求至櫃檯檢查護照並為手提行李秤重貼標籤，建議抓起飛前 2 小時抵達 T1，留足時間給管制區內代購！</p>
+              <div class="item-links">
+                <a class="chip-link" href="https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1" target="_blank" rel="noopener">📍 Kansai Airport Terminal 1</a>
+              </div>
+            </div>
+          </div>
+          <div class="item-card highlight-shop">
+            <div class="time-col">10:35</div>
+            <div>
+              <div class="item-title">🛍️ 代購任務 ③：關西機場 T1 國際線管制區內 — ANA × Chiikawa 聯名娃娃</div>
+              <p class="item-notes">⚠️【重要實務確認】
+1. 關西機場的「ANA FESTA」已全數閉店，且「管制區外（一般區域）完全沒有販售」！
+2. 必須在「過完安檢與海關出境後的 第 1 航廈 2F 國際線管制區內」購買！
+3. 指定販售店鋪（T1 國際線管制區內）：
+   • KIX DUTY FREE 北翼中間店 / 北翼先端店
+   • カワイイ バズ（Kawaii Buzz，06:30–末班機）
+4. 聯名娃娃極度搶手常有完售情形，一過海關立刻直奔北翼上述店家確認！</p>
+            </div>
+          </div>
+          <div class="item-card">
+            <div class="time-col">12:00</div>
+            <div>
+              <div class="item-title">✈️ VZ567 KIX &gt; TPE（泰越捷航空）</div>
+              <p class="item-notes">關西第 1 航廈飛桃園第 1 航廈（預計 14:20 抵達桃園，4 炮＋全代購圓滿返台！）。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: SHOPPING & MARKETS -->
+    <section id="tab-shopping" class="tab-panel">
+      <div class="card">
+        <h3>📱 手機一鍵開啟：重要官方連結捷徑</h3>
+        <div class="link-grid">
+          <a class="tap-btn" href="https://www.pokemon.co.jp/info/" target="_blank" rel="noopener">
+            <strong>🔗 寶可夢官方最新公告（原 Staff Voice）</strong>
+            <span>12/15 晚睡前檢查有無臨時整理券／新品</span>
+          </a>
+          <a class="tap-btn" href="https://www.lucua.jp/special/south-open/" target="_blank" rel="noopener">
+            <strong>🔗 LUCUA SOUTH 10F–13F 整理券網站</strong>
+            <span>12/15 晚確認規則／12/16 早上 08:00 AirWait 搶券</span>
+          </a>
+          <a class="tap-btn" href="https://www.pokemon.co.jp/shop/pokecen/osaka/" target="_blank" rel="noopener">
+            <strong>🔗 寶可夢中心 大阪梅田店（LUCUA SOUTH 13F）</strong>
+            <span>Day 2 (12/16) 早上出發前確認</span>
+          </a>
+          <a class="tap-btn" href="https://www.pokemon.co.jp/shop/pokecen/osakadx/" target="_blank" rel="noopener">
+            <strong>🔗 寶可夢中心 大阪心齋橋 DX（大丸本館 9F）</strong>
+            <span>Day 2 (12/16) 下午出發前確認</span>
+          </a>
+          <a class="tap-btn" href="https://maps.app.goo.gl/7uCUeezW7ZM7Ed3W9?g_st=il" target="_blank" rel="noopener">
+            <strong>📍 住宿飯店 Google Maps 導航</strong>
+            <span>REST COLLECTION Kujo Osaka (JJ Court 九条)</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>⚡ 代購 ①：大阪兩間寶可夢中心入場與整理券攻略</h3>
+        <div class="alert info">
+          <strong>行程亮點：</strong>梅田店與心齋橋 DX 店同在「御堂筋線」上，直達只要 <strong>7 分鐘（¥240）</strong>，已全部合併在 <strong>Day 2 (12/16 週三)</strong> 一次完封！
+        </div>
+        <ul>
+          <li><strong>店鋪 1（梅田）</strong>：<strong>Pokémon Center Osaka</strong> — 2026 已從原大丸梅田更名為 <strong>LUCUA SOUTH（ルクア サウス）13F</strong>（10:00–20:00）。</li>
+          <li><strong>店鋪 2（心齋橋）</strong>：<strong>Pokémon Center Osaka DX</strong> — 大丸心齋橋店 本館 9F（10:00–20:00）。</li>
+          <li><strong>入場與整理券規則</strong>：
+            <ul>
+              <li><strong>一般平日（12/16 週三）</strong>：兩間寶可夢中心單店通常<strong>免整理券自由入場</strong>（避開週五新品發售潮）。</li>
+              <li><strong>⚠️ LUCUA SOUTH 樓層特別注意</strong>：因 10F–13F「LUCUA キャラクターズワールド」為新開幕動漫專區，進入該樓層有時須透過官網 <strong>Airウェイト (AirWait)</strong> 搶<strong>當日早上 08:00 開放的線上整理券</strong>（請於 12/15 晚上點上方連結確認）。</li>
+            </ul>
+          </li>
+          <li><strong>代購清單目標</strong>：各店限定徽章（Logo Pin / 季節罐頭徽章）＋ 季節限定娃娃（冬季/聖誕款）。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>🐥 代購 ②：關西機場 ANA × Chiikawa 聯名娃娃</h3>
+        <div class="alert danger">
+          <strong>⚠️ 極重要避坑：</strong>關西機場的「ANA FESTA」已全數閉店，且<strong>管制區外（一般大廳）完全沒有販售</strong>！一定要<strong>過完安檢與海關出境後</strong>才能買！
+        </div>
+        <ul>
+          <li><strong>正確購買區域</strong>：<strong>第 1 航廈（T1）2F 國際線管制區內</strong>（VZ567 正好從 T1 出發！）。</li>
+          <li><strong>指定販售店鋪（過海關後直奔北翼）</strong>：
+            <ol>
+              <li><strong>KIX DUTY FREE 北翼中間店 / 北翼先端店</strong></li>
+              <li><strong>カワイイ バズ（Kawaii Buzz）</strong>（營業時間 06:30–末班機）</li>
+            </ol>
+          </li>
+          <li><strong>提醒</strong>：聯名商品極度搶手、常有缺貨/完售情況，一進管制區就先衝上述店家確認！</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>🎄 大阪三大聖誕市集實況比較</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>地區</th>
+                <th>活動名稱＆地點</th>
+                <th>2026 期間＆平日時間</th>
+                <th>特色與安排</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-good">
+                <td><strong>天王寺<br>（必逛首選）</strong></td>
+                <td>クリスマスマーケット in 大阪 てんしば 2026<br>（天王寺公園 てんしば）</td>
+                <td>11/20–12/25<br><strong>11:00–21:00</strong>（L.O. 20:30）<br>免費入場</td>
+                <td>規模最大最道地！3 棵巨大聖誕樹、光之隧道、德國熱紅酒、<strong>吃德國香腸</strong>。<br>👉 <strong>Day 2 18:30–21:00</strong> 完整 2.5 小時待到閉園！</td>
+              </tr>
+              <tr>
+                <td><strong>梅田（戶外）</strong></td>
+                <td>UMEDA SKY BUILDING Christmas 2026<br>（梅田藍天大廈 1F）</td>
+                <td>11/13–12/25<br><strong>12:00–22:00</strong>（L.O. 21:30）<br>點燈至 23:00</td>
+                <td>本場德國木屋市集、音樂連動光雕聖誕樹秀。<br>👉 <strong>Day 3 18:30–20:45</strong>。</td>
+              </tr>
+              <tr>
+                <td><strong>梅田（室內）</strong></td>
+                <td>阪急うめだ本店 9F 聖誕市集</td>
+                <td>11/18–12/25<br>百貨營業時間</td>
+                <td>全室內吹暖氣逛歐洲聖誕飾品與甜點。<br>👉 <strong>Day 2 11:45</strong> 逛完梅田寶可夢順遊。</td>
+              </tr>
+              <tr>
+                <td><strong>難波</strong></td>
+                <td>なんば光旅（Namba Parks）＆ 御堂筋彩燈</td>
+                <td>11/13–2/14<br><strong>17:00–24:00</strong> 免費</td>
+                <td>難波無獨立大型木屋市集，以大型花園燈飾為主。<br>👉 <strong>Day 3 白天逛難波</strong>，晚上可依體力彈性看燈。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: LADYBUG NOTES -->
+    <section id="tab-ladybug" class="tab-panel">
+      <div class="card">
+        <h3>🔥 極限 4 炮可行性評估（Day 4 早上 vs. Day 3 一日雙炮）</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>方案</th>
+                <th>可行性</th>
+                <th>優點 (Pros)</th>
+                <th>缺點與風險 (Cons) / 結論</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-bad">
+                <td><strong>方案 A：Day 4 早上 (12/18 五) 退房後衝一發再去機場</strong></td>
+                <td>❌ 極不推薦<br>（幾近不可行）</td>
+                <td>分散在最後一天早上</td>
+                <td>松島新地多數店家 <strong>14:00–15:00 才陸續開門</strong>（10:00 幾乎無妹子可選，舊愛 16:00 才上班）；且 12:00 飛機最晚 08:50 就得搭車，時間完全對不上！</td>
+              </tr>
+              <tr class="row-good">
+                <td><strong>方案 B：Day 3 (12/17 四) 一日雙炮（16:00 ＋ 21:30）</strong></td>
+                <td>✅ 強烈推薦<br>（唯一可行極限解）</td>
+                <td>中間間隔約 5.5 小時（去逛梅田藍天大廈＋吃飯休息），且飯店離松島新地僅步行 3–5 分，完美復刻「一天兩炮」傳說！</td>
+                <td>Kamagra 24 小時內上限 1 包（不可補藥），晚場主要靠自身體力與視覺刺激；Day 3 晚上在聖誕市集別喝太多酒！</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>💃 最新作戰計畫（配合目標舊愛班表：週三～週六 16:00–00:00）</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>炮次與時間</th>
+                <th>對象配置</th>
+                <th>戰術邏輯</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>第 1 炮｜12/15 (二) 21:40</strong></td>
+                <td>🔍 <strong>探新店找新妹子</strong></td>
+                <td>舊愛週二公休不在班上！首晚剛好用來探新店，完全不浪費週三、週四黃金時段（注意 24:00 準時關門）。</td>
+              </tr>
+              <tr class="row-good">
+                <td><strong>第 2 炮｜12/16 (三) 16:00</strong></td>
+                <td>❤️ <strong>找舊愛（第 1 回）</strong></td>
+                <td>搶她週三 16:00 剛開班頭香！人最少、她體力與狀態最佳；打完 18:00 輕鬆去天王寺聖誕市集。</td>
+              </tr>
+              <tr class="row-good">
+                <td><strong>第 3 炮｜12/17 (四) 16:00</strong></td>
+                <td>❤️ <strong>找舊愛（第 2 回）</strong></td>
+                <td>配合她 16:00 上班再戰一次，打完 18:00 出發去梅田藍天大廈看聖誕市集。</td>
+              </tr>
+              <tr>
+                <td><strong>第 4 炮｜12/17 (四) 21:30</strong></td>
+                <td>⚡ <strong>極限雙炮加碼</strong></td>
+                <td>她週四上班至 00:00，從梅田回來還來得及同日雙刷舊愛，或回訪週二探到的新天菜！</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>🎒 無托運行李（僅一只手提 7kg）影響與對策</h3>
+        <ul>
+          <li><strong>入境加速</strong>：Day 1 免等行李轉盤，預計 20:05–20:15 出關，約 21:15 即可抵達九條飯店。</li>
+          <li><strong>⚠️ 回程 7kg 嚴格限制</strong>：泰越捷航空 (VZ567) 隨身主包（56×36×23cm）＋隨身小包<strong>合計總重上限 7 kg</strong>，且櫃檯與登機口都會嚴格秤重貼標！</li>
+          <li><strong>必備神物</strong>：務必帶<strong>「手捲式真空壓縮袋」</strong>把兩間寶可夢中心的娃娃壓扁塞進手提行李，並預留約 1.5–2 kg 的空間給 Day 4 在機場管制區買的 Chiikawa 娃娃。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>💊 Kamagra Oral Jelly（果凍威而鋼）實戰與安全須知</h3>
+        <div class="alert warn">
+          <strong>使用時機：</strong>主成分 Sildenafil 100mg，約 <strong>15–30 分鐘</strong>起效，藥效窗口約 <strong>4–5 小時</strong>（需有性刺激才會勃起）。建議進店前 20–30 分鐘服用。
+        </div>
+        <ul>
+          <li><strong>飲食禁忌（極重要）</strong>：<strong>忌高油脂大餐</strong>（燒肉、濃湯拉麵、炸豬排會大幅延遲並削弱藥效），開戰前 1–2 小時請吃清爽食物（如烏龍麵）。亦忌葡萄柚。</li>
+          <li><strong>酒精禁忌</strong>：逛聖誕市集常喝熱紅酒，但<strong>過量飲酒會抑制中樞神經並與藥物產生低血壓疊加效果，容易頭暈或直接軟掉</strong>！Day 3 晚上要拚一日雙炮請改喝熱巧克力！</li>
+          <li><strong>劑量上限與絕對禁忌</strong>：<strong>24 小時內上限 1 包（100mg）</strong>，切勿一日兩包！絕對不可與硝酸鹽類藥物或 RUSH（Poppers）併用，會引發危險低血壓。異常勃起超過 4 小時請立即就醫。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>✅ 行前＆代購隨身 Check-list（可勾選，自動儲存）</h3>
+        <div class="checklist" id="checklist">
+          <label class="check-item"><input type="checkbox" data-id="c1" /><span>準備 2–3 個「手捲式真空壓縮袋」（壓扁寶可夢＆Chiikawa 娃娃塞 7kg 手提）</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c2" /><span>手機設定好 Suica / ICOCA 並儲值足夠車資（約 ¥6,000）</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c3" /><span>準備 Kamagra 果凍（少量個人自用隨身攜帶）</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c4" /><span>12/15 晚上睡前：確認寶可夢官網公告 ＆ LUCUA SOUTH 12/16 是否需 08:00 搶 AirWait 整理券</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c5" /><span>12/16 白天：完成梅田＋心齋橋 DX 兩間寶可夢徽章與季節娃娃代購</span></label>
+          <label class="check-item"><input type="checkbox" data-id="c6" /><span>12/18 出境後：直奔 KIX T1 國際線管制區北翼（KIX DUTY FREE / Kawaii Buzz）買 ANA × Chiikawa</span></label>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: TRANSIT & BUDGET -->
+    <section id="tab-transit" class="tab-panel">
+      <div class="card">
+        <h3>🚇 每日交通明細與車資試算</h3>
+        <div class="rate-bar">
+          <label for="fx-rate">匯率 (JPY ➔ TWD)：</label>
+          <input id="fx-rate" type="number" step="0.005" value="0.21" />
+          <span style="font-size:12px; color:#64748b;">（修改匯率即自動重算下方台幣金額；建議全程刷手機 Suica/ICOCA）</span>
+        </div>
+        <div class="table-wrap">
+          <table id="transit-table">
+            <thead>
+              <tr>
+                <th>天數</th>
+                <th>區間與搭乘路線</th>
+                <th>日圓 (JPY)</th>
+                <th>台幣 (TWD)</th>
+                <th>備註與出口提醒</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-jpy="1490"><td>Day 1 (二)</td><td>關西機場 T1 ➔ 南海難波（Rapi:t 特急 / 空港急行）</td><td>¥1,490</td><td class="twd"></td><td>搭空港急行僅 ¥970（慢約 6 分）；Rapi:t 有對號座</td></tr>
+              <tr data-jpy="210"><td>Day 1 (二)</td><td>大阪難波 ➔ 九条（阪神難波線）</td><td>¥210</td><td class="twd"></td><td>2 站約 4 分；走 1 號出口（有電梯）</td></tr>
+              <tr data-jpy="240"><td>Day 2 (三)</td><td>九条 ➔ 梅田（中央線至本町轉御堂筋線）</td><td>¥240</td><td class="twd"></td><td>往 LUCUA SOUTH 13F 寶可夢＆阪急 9F</td></tr>
+              <tr data-jpy="240"><td>Day 2 (三)</td><td>梅田 ➔ 心齋橋（御堂筋線直達 7 分）</td><td>¥240</td><td class="twd"></td><td>直達大丸心齋橋（Pokémon Center Osaka DX）</td></tr>
+              <tr data-jpy="210"><td>Day 2 (三)</td><td>大阪難波 ➔ 九条（阪神難波線回飯店卸貨）</td><td>¥210</td><td class="twd"></td><td>兩間寶可夢戰利品一次放回飯店</td></tr>
+              <tr data-jpy="290"><td>Day 2 (三)</td><td>九条 ➔ 天王寺（中央線至本町轉御堂筋線）</td><td>¥290</td><td class="twd"></td><td>往天王寺公園 てんしば 聖誕市集</td></tr>
+              <tr data-jpy="290"><td>Day 2 (三)</td><td>天王寺 ➔ 九条（御堂筋線至本町轉中央線）</td><td>¥290</td><td class="twd"></td><td>市集逛到 21:00 打烊回飯店</td></tr>
+              <tr data-jpy="210"><td>Day 3 (四)</td><td>九条 ➔ 大阪難波（阪神難波線直達 4 分）</td><td>¥210</td><td class="twd"></td><td>往道頓堀 / 難波午餐＆逛街</td></tr>
+              <tr data-jpy="210"><td>Day 3 (四)</td><td>大阪難波 ➔ 九条（阪神難波線回飯店）</td><td>¥210</td><td class="twd"></td><td>回飯店準備 16:00 下午場</td></tr>
+              <tr data-jpy="240"><td>Day 3 (四)</td><td>九条 ➔ 梅田（中央線至本町轉御堂筋線）</td><td>¥240</td><td class="twd"></td><td>往梅田藍天大廈聖誕市集</td></tr>
+              <tr data-jpy="240"><td>Day 3 (四)</td><td>梅田 ➔ 九条（御堂筋線至本町轉中央線）</td><td>¥240</td><td class="twd"></td><td>回飯店／極限第 4 炮夜場</td></tr>
+              <tr data-jpy="210"><td>Day 4 (五)</td><td>九条 ➔ 大阪難波（阪神難波線）</td><td>¥210</td><td class="twd"></td><td>走九條站 1 號出口電梯</td></tr>
+              <tr data-jpy="1490"><td>Day 4 (五)</td><td>南海難波 ➔ 關西機場 T1（Rapi:t / 空港急行）</td><td>¥1,490</td><td class="twd"></td><td>搭空港急行僅 ¥970</td></tr>
+              <tr class="row-total">
+                <td>合計</td>
+                <td>4 天總車資（以機場搭 Rapi:t 計）</td>
+                <td id="total-jpy">¥5,570</td>
+                <td id="total-twd"></td>
+                <td>若機場改搭南海空港急行（¥970），總計可省 ¥1,040（總計 ¥4,530）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>✈️ 關西機場 (KIX T1) ⇄ 九條飯店 往返方案比較</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>方案名稱</th>
+                <th>路線與轉乘</th>
+                <th>時間</th>
+                <th>單程車資</th>
+                <th>說明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-good">
+                <td><strong>方案 A：南海 Rapi:t ＋ 阪神難波線（★最推）</strong></td>
+                <td>KIX ➔ 南海 Rapi:t 至「難波」➔ 轉阪神難波線至「九条」</td>
+                <td>約 55 分</td>
+                <td>¥1,700</td>
+                <td>全車對號座最舒適，九條站 1 號出口有電梯直達地面</td>
+              </tr>
+              <tr>
+                <td><strong>方案 B：南海空港急行 ＋ 阪神難波線（CP 首選）</strong></td>
+                <td>KIX ➔ 南海空港急行至「難波」➔ 轉阪神難波線至「九条」</td>
+                <td>約 60 分</td>
+                <td>¥1,180</td>
+                <td>只慢 6 分鐘但省 ¥520，直接刷手機 IC 卡免劃位</td>
+              </tr>
+              <tr>
+                <td><strong>方案 C：JR 關空快速 ＋ 地鐵中央線</strong></td>
+                <td>KIX ➔ JR 關空快速至「弁天町」➔ 轉中央線至「九条」</td>
+                <td>約 65 分</td>
+                <td>¥1,400</td>
+                <td>九條中央線 6 號出口無電梯，帶行李須改走 2 號出口</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // Top tabs
+    const tabBtns = document.querySelectorAll(".tab-btn");
+    const tabPanels = document.querySelectorAll(".tab-panel");
+    tabBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        tabBtns.forEach(b => b.classList.remove("active"));
+        tabPanels.forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
+      });
+    });
+
+    // Day filters
+    const dayPills = document.querySelectorAll(".day-pill");
+    const daySections = document.querySelectorAll(".day-section");
+    dayPills.forEach(pill => {
+      pill.addEventListener("click", () => {
+        dayPills.forEach(p => p.classList.remove("active"));
+        pill.classList.add("active");
+        const target = pill.dataset.day;
+        daySections.forEach(sec => {
+          sec.style.display = (target === "all" || sec.dataset.day === target) ? "block" : "none";
+        });
+      });
+    });
+
+    // FX Calculator
+    const fxInput = document.getElementById("fx-rate");
+    function updateRates() {
+      const rate = parseFloat(fxInput.value) || 0.21;
+      let totalJpy = 0;
+      document.querySelectorAll("#transit-table tbody tr[data-jpy]").forEach(row => {
+        const jpy = parseInt(row.dataset.jpy, 10);
+        totalJpy += jpy;
+        row.querySelector(".twd").textContent = "NT$" + Math.round(jpy * rate).toLocaleString();
+      });
+      document.getElementById("total-jpy").textContent = "¥" + totalJpy.toLocaleString();
+      document.getElementById("total-twd").textContent = "NT$" + Math.round(totalJpy * rate).toLocaleString();
+    }
+    fxInput.addEventListener("input", updateRates);
+    updateRates();
+
+    // Persistent Checklist
+    const STORAGE_KEY = "osaka_2026_checklist_v1";
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    document.querySelectorAll("#checklist input[type='checkbox']").forEach(cb => {
+      const id = cb.dataset.id;
+      if (saved[id]) {
+        cb.checked = true;
+        cb.closest(".check-item").classList.add("done");
+      }
+      cb.addEventListener("change", () => {
+        saved[id] = cb.checked;
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+        cb.closest(".check-item").classList.toggle("done", cb.checked);
+      });
+    });
+  </script>
+</body>
+</html>
